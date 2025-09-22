@@ -1,0 +1,17 @@
+{
+  "name": "mcp-arcgis",
+  "version": "1.0.0",
+  "description": "POC MCP to ArcGIS REST JS",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "qQsss777",
+  "dependencies": {
+    "@esri/arcgis-rest-geocoding": "^4.0.3",
+    "@esri/arcgis-rest-places": "^1.2.0",
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "dotenv": "^17.2.2",
+    "zod": "^3.25.76"
+  }
+}
