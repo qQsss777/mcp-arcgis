@@ -44,3 +44,8 @@ The MCP server exposes a tool to list database tables and search in tables.
 }
 ```
 - Ask for get informations about restaurants around 1 kilometers from an adress in France.
+Example* :
+
+![Log results](images/result.png)
+
+*Result displayed on this picture could be not exhaustive

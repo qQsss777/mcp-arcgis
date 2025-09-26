@@ -20,7 +20,6 @@ const __dirname = path.dirname(__filename);
  * Load environment variables from .env file
  */
 dotenv.config({ path: path.join(__dirname, "../.env") });
-
 const authentication = ApiKeyManager.fromKey(process.env.API_KEY);
 
 const server = new McpServer({
